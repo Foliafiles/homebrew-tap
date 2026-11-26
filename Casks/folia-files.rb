@@ -1,6 +1,6 @@
 cask "folia-files" do
-  version "1.6"
-  sha256 "ed5b2abab8f0002862102ca79a87bd3fcef9f9b8ead0c66070f2f5b703baa6f9"
+  version "1.7"
+  sha256 "11be8d6363d8ff3d3710d00ddfc49f43fab55c1ad8f94909e06a800fd6b5a97a"
 
   url "https://foliafiles.com/downloads/Folia-Files-#{version}.dmg"
   name "Folia Files"
